@@ -1,0 +1,3 @@
+pts_detected,last_sfn,beacon_period_ms,avg_sync_ms,assoc_ok,avg_assoc_ms,lbt_attempts,lbt_defers,harq_acks,harq_nacks,tot_tx,tot_rx,pdr_pct,mean_lat_ms,p999_lat_ms,max_lat_ms,jitter_ms
+8,599,50.0000,211.4584,8,111.8490,5184,1841,808,886,800,1567,100.00,1059.7975,3648.7049,3652.5001,971.2208
+8,599,50.0000,211.4584,8,111.8490,5184,1841,808,886,800,1567,100.00,1059.7975,3648.7049,3652.5001,971.2208

@@ -1,3 +1,6 @@
 export NS_LOG="Dect2020ExtMac=level_all|prefix_time|prefix_node:Dect2020ExtMacScheduler=level_all|prefix_time|prefix_node:Dect2020ExtPhy=level_info|prefix_time|prefix_node"
 ./ns3 run dect2020ext 2> contrib/dect-nr-ext/dect2020ext.log
 
+python3 contrib/dect-nr-ext/parse_kpis.py --log contrib/dect-nr-ext/dect2020ext_8pts.log --nodes 8 --out-csv contrib/dect-nr-ext/kpis_baseline.csv
+
+python contrib/dect-nr-ext/dect2020ext_topology.py 

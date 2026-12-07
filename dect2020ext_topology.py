@@ -42,5 +42,5 @@ nx.draw_networkx_edge_labels(graph, position, edge_labels, font_size=20)
 plt.axis('on')
 plt.grid(True)
 plt.margins(0.4)
-#plt.show()
-plt.savefig('dect2020ext_topology_8PT.png', dpi=300, bbox_inches='tight')
+
+plt.savefig('contrib/dect-nr-ext/dect2020ext_topology_8pts.png', dpi=300, bbox_inches='tight')
