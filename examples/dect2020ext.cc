@@ -73,7 +73,7 @@ main(int argc, char *argv[])
     // ###### PT ######
     // ################
 
-    int ptNumber = 2;
+    int ptNumber = 8;
     NodeContainer ptNodes;
     Ptr<UniformRandomVariable> randomRadius = CreateObject<UniformRandomVariable>();
     randomRadius->SetAttribute("Min", DoubleValue(10.0));

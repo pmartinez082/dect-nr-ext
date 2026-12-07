@@ -4,3 +4,4 @@ venv/
 !/logs/.gitkeep
 dect2020ext.log
 DECT NR+/.obsidian/
+.venv/*

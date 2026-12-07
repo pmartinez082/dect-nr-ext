@@ -358,7 +358,6 @@ Dect2020ExtPhy::Send(Ptr<Packet> packet, PhyControlFieldT phyControlField, bool 
     params->m_txPacket->AddHeader(phyControlField);
     params->m_currentChannelNumber = m_mac->GetOperatingChannelNumber();
     params->m_random = random;
-    params->txMobility = m_mobilityModel;
 
     // Calculate the TX duration based on the packet size and MCS
     Time duration = Time(NanoSeconds(CalculateTxDurationNs(phyControlField)));
